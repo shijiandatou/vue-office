@@ -1,5 +1,4 @@
 import {createRouter, createWebHashHistory} from 'vue-router'
-console.log(createRouter)
 export default createRouter({
     history: createWebHashHistory(),
     routes: [
