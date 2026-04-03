@@ -52,7 +52,8 @@ export default {
         };
     },
     mounted() {
-        let path = location.hash.match(/^#(\/.*?)(\?|$)/)[1];
+        let match = location.hash.match(/^#(\/.*?)(\?|$)/);
+        let path = match ? match[1] : '/';
         this.defaultActive = path === '/' ? '/vue-office-docx' : path;
     },
     methods: {
